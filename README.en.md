@@ -1,5 +1,8 @@
 # Prompts Without Waste
 
+![ARCKHÉ AI](capa/capa.png)
+
+
 [English guide](guia/en/) · [English](README.en.md) · [Español](README.es.md)
 
 ## What it is
@@ -7,7 +10,7 @@
 A kit for Claude Code and Codex users who want to identify which instructions lead to repeated work. It includes rewrite examples, an audit prompt, a Python inventory tool, and a before-and-after comparison template. The inventory tool runs locally on the files you select and uses the Python standard library.
 
 - [Tips and a prompt to copy](DICAS.md)
-- [Audit demonstration in the INEMA environment](AUDITORIA.md)
+- [Audit demonstration in the ARCKHÉ AI environment](AUDITORIA.md)
 - [Build and measure from scratch](PLAYBOOK.md)
 - [Comparison spreadsheet](kit/comparacao.csv)
 

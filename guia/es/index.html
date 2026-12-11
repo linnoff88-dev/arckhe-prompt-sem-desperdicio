@@ -1,28 +1,29 @@
 <!doctype html>
 <html lang="es"><head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prompts sin Desperdicio · INEMA.CLUB</title><meta name="description" content="Audita tus instrucciones de Claude Code y Codex.">
-<link rel="canonical" href="https://inematds.github.io/prompt-sem-desperdicio/guia/es/">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/prompt-sem-desperdicio/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/prompt-sem-desperdicio/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/prompt-sem-desperdicio/guia/es/">
-<meta property="og:image" content="https://inematds.github.io/prompt-sem-desperdicio/guia/assets/banner-es.jpg">
+<title>Prompts sin Desperdicio · ARCKHÉ AI</title><meta name="description" content="Audita tus instrucciones de Claude Code y Codex.">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-prompt-sem-desperdicio/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-prompt-sem-desperdicio/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-prompt-sem-desperdicio/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-prompt-sem-desperdicio/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-prompt-sem-desperdicio/guia/assets/banner-es.jpg">
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -33,7 +34,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -47,7 +48,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -60,11 +61,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -233,7 +234,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -286,7 +287,7 @@ main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);f
 </style>
 </head><body>
 <div class="topo"><div class="wrap">
-  <span class="marca"><a class="logo" href="#top">Prompt sin Desperdicio</a><span class="sep" aria-hidden="true">|</span><a class="inema" href="https://inema.club">INEMA.CLUB</a></span>
+  <span class="marca"><a class="logo" href="#top">Prompt sin Desperdicio</a><span class="sep" aria-hidden="true">|</span><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-prompt-sem-desperdicio">ARCKHÉ AI</a></span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">Consejos</a><a href="#comecar">En la práctica</a><a href="#video">Vídeo</a><a href="#prova">Mediciones</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="page" href="./">ES</a></span>
 </div></div>
@@ -314,19 +315,19 @@ main .sec-label{font-family:Sora,system-ui;font-size:clamp(1rem,2.1vw,1.35rem);f
 <article class="card"><h3>Procedimiento rígido</h3><p>Define el objetivo y cómo comprobarás que se ha cumplido. Reserva la secuencia fija para los casos en que el orden afecta al resultado. Pide evidencias que respalden la decisión y evita imponer guiones de razonamiento.</p></article>
 <article class="card"><h3>Uso obligatorio de herramientas y subagentes</h3><p>Compara las opciones usando una interfaz común para acciones similares. Delega cuando esa parte de la tarea requiera su propio contexto o se beneficie del trabajo en paralelo.</p></article>
 <article class="card"><h3>Límites mal calibrados</h3><p>Muestra el tiempo restante, ajusta el presupuesto al modelo y a la tarea y sustituye las advertencias genéricas por condiciones concretas.</p></article></div>
-<p><a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/DICAS.md">Leer el catálogo completo de consejos y ejemplos en portugués</a></p></div></section>
+<p><a href="https://github.com/linnoff88-dev/arckhe-prompt-sem-desperdicio/blob/main/DICAS.md">Leer el catálogo completo de consejos y ejemplos en portugués</a></p></div></section>
 <section id="importantes"><div class="wrap"><div class="col"><p class="sec-label">Cuestiones importantes</p><h2>¿Qué reglas conviene conservar?</h2><p>Los permisos, las confirmaciones, las validaciones funcionales y los límites reales cumplen una función. Antes de acortar una regla, registra el fallo que evita. Un paso predecible puede convertirse en una prueba automatizada. Un requisito específico puede documentarse junto a la rutina a la que se aplica.</p></div></div></section>
 <section id="precisa"><div class="wrap"><div class="col"><p class="sec-label">Antes de empezar</p><h2>Tu proyecto y una tarea representativa</h2><p>Elige una tarea cuyo resultado puedas verificar. Si quieres medir el efecto, ejecuta cada versión en una copia con el mismo modelo y el mismo criterio de aceptación.</p></div></div></section>
 <section id="comecar"><div class="wrap"><div class="col"><p class="sec-label">En la práctica</p><h2>Copia la solicitud de auditoría</h2><p>Abre el agente en el proyecto, pega esta solicitud y lee el informe.</p>
 <div class="pedido"><p id="pedidoTxt">Audita las instrucciones, herramientas y rutinas de este proyecto en modo de solo lectura. Indica la ubicación y la evidencia de cada hallazgo. Busca verificaciones repetidas, revisiones después de cada acción, pasos rígidos, herramientas con funciones solapadas, delegación obligatoria y límites mal calibrados. Explica qué protege cada regla, qué valdría la pena probar en una copia y cómo medirlo. Conserva las autorizaciones y las verificaciones funcionales. Distingue lo observado, las hipótesis y lo que requiere medición. Cita el archivo y la línea sin copiar datos privados. Entrega el informe sin aplicar cambios.</p><button type="button" id="copiar" class="btn"><span id="copiarTxt">Copiar solicitud</span></button><span id="aviso" role="status"></span></div>
-<p><a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/README.es.md">Abrir el kit y las instrucciones de instalación</a> · <a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/PLAYBOOK.md">Construir desde cero (en portugués)</a></p><p>Tokens por resultado aprobado = tokens de todos los intentos divididos entre el número de resultados aprobados.</p></div></div></section>
+<p><a href="https://github.com/linnoff88-dev/arckhe-prompt-sem-desperdicio/blob/main/README.es.md">Abrir el kit y las instrucciones de instalación</a> · <a href="https://github.com/linnoff88-dev/arckhe-prompt-sem-desperdicio/blob/main/PLAYBOOK.md">Construir desde cero (en portugués)</a></p><p>Tokens por resultado aprobado = tokens de todos los intentos divididos entre el número de resultados aprobados.</p></div></div></section>
 <section id="video"><div class="wrap"><div class="col"><p class="sec-label">Vídeos</p><h2>Ve la auditoría paso a paso</h2><!-- VIDEO: entra o explicativo quando publicado --><figure id="video-previa"><img src="../assets/video-previa.jpg" loading="lazy" width="1280" height="720" alt="Portada del video: Claude Code, ¿89% más?"></figure><p class="video-status">El vídeo explicativo está en producción.</p></div></div></section>
 <section id="prova"><div class="wrap"><div class="col"><p class="sec-label">Mediciones</p><h2>El resultado de la prueba y lo que observamos aquí</h2><p><strong>Un 89% más de costo por solicitud de soporte.</strong> Ese fue el aumento medio cuando un segundo modelo revisó cada llamada a una herramienta en una prueba experimental de atención al cliente. La tasa de aciertos se mantuvo estable. <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">Experimento de Anthropic del 8 de diciembre de 2026</a>.</p>
-<p><strong>71.874 bytes en cinco archivos.</strong> En la auditoría del entorno INEMA, apareció una regla de revisión independiente en dos capas globales. El inventario mide el tamaño de los archivos e indica dónde investigar. <a href="https://github.com/inematds/prompt-sem-desperdicio/blob/main/AUDITORIA.md">Leer el informe en portugués</a>.</p><p>El comando oficial también devolvió un informe de solo lectura para el proyecto. Entre los indicios verificados hay dos estados con fecha en la guía interna y una nota antigua. La configuración se mantuvo intacta durante la auditoría.</p></div></div></section>
+<p><strong>71.874 bytes en cinco archivos.</strong> En la auditoría del entorno ARCKHÉ AI, apareció una regla de revisión independiente en dos capas globales. El inventario mide el tamaño de los archivos e indica dónde investigar. <a href="https://github.com/linnoff88-dev/arckhe-prompt-sem-desperdicio/blob/main/AUDITORIA.md">Leer el informe en portugués</a>.</p><p>El comando oficial también devolvió un informe de solo lectura para el proyecto. Entre los indicios verificados hay dos estados con fecha en la guía interna y una nota antigua. La configuración se mantuvo intacta durante la auditoría.</p></div></div></section>
 <section id="perguntas"><div class="wrap"><div class="col"><p class="sec-label">Preguntas</p><h2>Antes de editar</h2><details><summary>¿El kit modifica el proyecto?</summary><p>El programa solo lee los archivos seleccionados y genera el informe en la terminal.</p></details><details><summary>¿Cómo sé si he ahorrado?</summary><p>Compara las mismas tareas antes y después, contabilizando los fallos y las entregas aprobadas.</p></details></div></div></section>
-<section class="fecho"><div class="wrap"><h2>¿Qué regla pondrías a prueba primero?</h2><p>Kit gratis en <a href="https://inema.club">inema.club</a>, directamente en internet.</p><div class="cta"><a class="btn" href="#comecar">Copiar la solicitud</a></div></div></section>
+<section class="fecho"><div class="wrap"><h2>¿Qué regla pondrías a prueba primero?</h2><p>Kit gratis en <a href="https://linnoff88-dev.github.io/arckhe-prompt-sem-desperdicio">arckhe</a>, directamente en internet.</p><div class="cta"><a class="btn" href="#comecar">Copiar la solicitud</a></div></div></section>
 </main>
-<footer><div class="wrap"><nav aria-label="Pie de página"><span>Prompt sin Desperdicio · kit de INEMA</span><a class="inema" href="https://inema.club">INEMA.CLUB</a><a href="https://github.com/inematds/prompt-sem-desperdicio">GitHub</a></nav><button class="tema" id="tema" type="button">Tema claro</button></div></footer>
+<footer><div class="wrap"><nav aria-label="Pie de página"><span>Prompt sin Desperdicio · kit de ARCKHÉ AI</span><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-prompt-sem-desperdicio">ARCKHÉ AI</a><a href="https://github.com/linnoff88-dev/arckhe-prompt-sem-desperdicio">GitHub</a></nav><button class="tema" id="tema" type="button">Tema claro</button></div></footer>
 <script>
 const theme = document.getElementById('tema');
 const themeKey = 'prompt-audit-theme';

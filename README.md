@@ -1,5 +1,8 @@
 # Prompt sem desperdício
 
+![ARCKHÉ AI](capa/capa.png)
+
+
 [Guia em português](guia/) · [English](README.en.md) · [Español](README.es.md)
 
 ## O que é
@@ -7,7 +10,7 @@
 Um kit para quem usa Claude Code ou Codex e quer descobrir quais instruções geram trabalho repetido. Você recebe exemplos de reescrita, um pedido de auditoria, um inventário em Python e um modelo de comparação antes e depois. O inventário funciona localmente com arquivos escolhidos por você e a biblioteca padrão do Python.
 
 - [Dicas e prompt para copiar](DICAS.md)
-- [Auditoria demonstrada no ambiente INEMA](AUDITORIA.md)
+- [Auditoria demonstrada no ambiente ARCKHÉ AI](AUDITORIA.md)
 - [Construir e medir do zero](PLAYBOOK.md)
 - [Planilha de comparação](kit/comparacao.csv)
 

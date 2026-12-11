@@ -1,4 +1,4 @@
-# Auditoria de leitura no ambiente INEMA
+# Auditoria de leitura no ambiente ARCKHÉ AI
 
 Foram inspecionados os arquivos de instrução e o índice de memória acessíveis na sessão, envolvendo Claude Code e Codex no projeto WiFi. As medições abaixo são tamanhos em disco. A quantidade de texto injetada na sessão pode variar com o cliente, as ferramentas e as leituras que o agente faz.
 
